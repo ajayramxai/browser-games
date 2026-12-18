@@ -1,6 +1,6 @@
 # Browser games
 
-Two small, polished browser games I built with Claude Code. Each one is a single HTML file: no build step, no install,
+Three small, polished browser games I built with Claude Code. Each one is a single HTML file: no build step, no install,
 no ads, no sign-up. They work on phone (touch) and desktop (keyboard and mouse).
 
 **[▶ Play them here](https://ajayramxai.github.io/browser-games/)**
@@ -37,6 +37,24 @@ It started from a design brief that studied what players love and hate about gam
 complaint into a rule: [`docs/inkland-design.md`](docs/inkland-design.md).
 
 **[▶ Play Inkland](https://ajayramxai.github.io/browser-games/inkland/)**
+
+## Pulsebreak
+
+A neon arena survival shooter. You are one ship in the dark; enemies pour in from every edge and every level asks for
+more kills while everything gets faster and tougher. Clear a level, pick one of three upgrades, and face a boss every
+five levels.
+
+![Pulsebreak boss fight](docs/pulsebreak.png)
+
+- Seven enemy types unlocked as you climb: drifters, weaving darters, splitters, shielded wardens you must flank, orbiting spinners, charging hunters and swarms
+- A boss every five levels with ring bullets, aimed bursts, minion drops and a charge
+- Fifteen upgrades in three rarity tiers: split shot, pierce, seekers, orbital blades, arc lightning, time dilation, aegis shield and more
+- The Pulse: kills charge a shockwave that blasts everything around you and wipes enemy bullets; dash with invulnerability frames
+- Hit-stop, screen shake, shattering enemies, combo counter, a grid that pulses on every kill
+- Every sound and the music are synthesised in code; the music gets heavier with each level
+- WASD + mouse on desktop; left-thumb stick and tap on phone; best level saved locally
+
+**[▶ Play Pulsebreak](https://ajayramxai.github.io/browser-games/pulsebreak/)**
 
 ## Run locally
 
